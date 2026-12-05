@@ -27,4 +27,4 @@ The installer records the selected backend in `.qwen-extension-settings.json`; n
 
 ## Source prerelease boundary
 
-Version `0.1.0-rc.1` changes only packaging/onboarding and the sensitive prompt's prerelease notice; tool list, endpoint and credential reference stay unchanged. Normal repository/tag installation is validated after publication. No production authentication, model/media generation or billing proof. Current upstream head77b2196 platform evidence: https://github.com/AceDataCloud/qwen-code/actions/runs/39142135018 .
+Version `0.1.0-rc.1` changes only packaging/onboarding and the sensitive prompt's prerelease notice; tool list, endpoint and credential reference stay unchanged. Normal repository/tag installation is validated after publication. No production authentication, model/media generation or billing proof. Historical upstream candidate 77b2196 platform evidence: https://github.com/AceDataCloud/qwen-code/actions/runs/39142135018 .
